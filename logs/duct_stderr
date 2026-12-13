@@ -1,0 +1,335 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 06:56:47,129 [    INFO] Validating 18 files
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+2026-12-13 06:57:11,459 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:57:12,215 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:57:12,341 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:57:13,093 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:57:13,286 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:57:13,523 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:57:13,580 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:57:13,583 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+2026-12-13 06:57:33,041 [    INFO] [1/18] sub-810268/sub-810268_ses-multiplane-ophys-810268-2025-10-21-12-14-53_ophys.nwb: OK
+2026-12-13 06:57:35,443 [    INFO] [2/18] sub-815059/sub-815059_ses-multiplane-ophys-815059-2025-10-24-11-49-28_ophys.nwb: OK
+2026-12-13 06:57:35,672 [    INFO] [3/18] sub-815059/sub-815059_ses-multiplane-ophys-815059-2025-10-23-11-51-43_ophys.nwb: OK
+2026-12-13 06:57:36,698 [    INFO] [4/18] sub-815059/sub-815059_ses-multiplane-ophys-815059-2025-10-22-12-33-30_ophys.nwb: OK
+2026-12-13 06:57:37,448 [    INFO] [5/18] sub-826619/sub-826619_ses-multiplane-ophys-826619-2025-12-11-11-51-11_ophys.nwb: OK
+2026-12-13 06:57:38,281 [    INFO] [6/18] sub-810268/sub-810268_ses-multiplane-ophys-810268-2025-10-16-14-12-53_ophys.nwb: OK
+2026-12-13 06:57:38,463 [    INFO] [7/18] sub-810268/sub-810268_ses-multiplane-ophys-810268-2025-10-17-12-17-32_ophys.nwb: OK
+2026-12-13 06:57:38,543 [    INFO] [8/18] sub-826619/sub-826619_ses-multiplane-ophys-826619-2025-12-12-11-35-12_ophys.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+2026-12-13 06:58:13,740 [    INFO] [9/18] sub-826619/sub-826619_ses-multiplane-ophys-826619-2025-12-05-15-08-24_ophys.nwb: OK
+2026-12-13 06:58:19,028 [    INFO] [10/18] sub-809092/sub-809092_ses-multiplane-ophys-809092-2025-10-02-12-05-35_ophys.nwb: OK
+2026-12-13 06:58:19,417 [    INFO] [11/18] sub-826616/sub-826616_ses-multiplane-ophys-826616-2026-01-15-11-15-21_ophys.nwb: OK
+2026-12-13 06:58:20,382 [    INFO] [12/18] sub-809092/sub-809092_ses-multiplane-ophys-809092-2025-10-01-12-34-23_ophys.nwb: OK
+2026-12-13 06:58:20,699 [    INFO] [13/18] sub-823093/sub-823093_ses-multiplane-ophys-823093-2025-12-03-14-14-47_ophys.nwb: OK
+2026-12-13 06:58:21,495 [    INFO] [14/18] sub-823093/sub-823093_ses-multiplane-ophys-823093-2025-12-01-11-37-43_ophys.nwb: OK
+2026-12-13 06:58:21,837 [    INFO] [15/18] sub-823093/sub-823093_ses-multiplane-ophys-823093-2025-12-02-11-36-31_ophys.nwb: OK
+2026-12-13 06:58:22,085 [    INFO] [16/18] sub-809092/sub-809092_ses-multiplane-ophys-809092-2025-10-08-13-17-11_ophys.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+2026-12-13 06:58:56,509 [    INFO] [17/18] sub-826616/sub-826616_ses-multiplane-ophys-826616-2026-01-08-12-39-23_ophys.nwb: OK
+2026-12-13 06:59:02,697 [    INFO] [18/18] sub-826616/sub-826616_ses-multiplane-ophys-826616-2026-01-09-12-58-11_ophys.nwb: OK
+2026-12-13 06:59:04,083 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 18
+By severity:
+  INFO: 18
+By validator:
+  dandi: 18
+By standard:
+  DANDI-LAYOUT: 18
+2026-12-13 06:59:04,084 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.56.45Z-3906.log
+2026-12-13 06:59:04,602 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.59.04Z-9781.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 

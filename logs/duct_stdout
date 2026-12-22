@@ -1,0 +1,58 @@
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001709 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001709/001709/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001709/sub-826616/sub-826616_ses-multiplane-ophys-826616-2026-01-15-11-15-21_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001709/001709/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001709/sub-823093/sub-823093_ses-multiplane-ophys-823093-2025-12-03-14-14-47_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001709/001709/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001709/sub-815059/sub-815059_ses-multiplane-ophys-815059-2025-10-23-11-51-43_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001709/001709/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001709/sub-823093/sub-823093_ses-multiplane-ophys-823093-2025-12-01-11-37-43_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001709/001709/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001709/sub-810268/sub-810268_ses-multiplane-ophys-810268-2025-10-17-12-17-32_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001709/001709/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001709/sub-823093/sub-823093_ses-multiplane-ophys-823093-2025-12-02-11-36-31_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001709/001709/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001709/sub-815059/sub-815059_ses-multiplane-ophys-815059-2025-10-24-11-49-28_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001709/001709/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001709/sub-815059/sub-815059_ses-multiplane-ophys-815059-2025-10-22-12-33-30_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001709/001709/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001709/sub-809092/sub-809092_ses-multiplane-ophys-809092-2025-10-02-12-05-35_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001709/001709/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001709/sub-810268/sub-810268_ses-multiplane-ophys-810268-2025-10-21-12-14-53_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001709/001709/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001709/sub-826616/sub-826616_ses-multiplane-ophys-826616-2026-01-08-12-39-23_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001709/001709/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001709/sub-826619/sub-826619_ses-multiplane-ophys-826619-2025-12-12-11-35-12_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001709/001709/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001709/sub-826619/sub-826619_ses-multiplane-ophys-826619-2025-12-11-11-51-11_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001709/001709/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001709/sub-826616/sub-826616_ses-multiplane-ophys-826616-2026-01-09-12-58-11_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001709/001709/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001709/sub-809092/sub-809092_ses-multiplane-ophys-809092-2025-10-08-13-17-11_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001709/001709/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001709/sub-826619/sub-826619_ses-multiplane-ophys-826619-2025-12-05-15-08-24_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001709/001709/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001709/sub-810268/sub-810268_ses-multiplane-ophys-810268-2025-10-16-14-12-53_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001709/001709/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001709/sub-809092/sub-809092_ses-multiplane-ophys-809092-2025-10-01-12-34-23_ophys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 18)
+Registered 18 of 18 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001709 (--missing-file-content=stream, -J 8) ===
+dandi validate exited with 0
+=== Summarizing results ===
+=== Writing results ===
+run(ok): /home/runner/work/001709/001709/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001709/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
